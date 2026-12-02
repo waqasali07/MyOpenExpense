@@ -1,4 +1,4 @@
-# [openexpense.org](https://www.openexpense.org)
+# MyOpenExpense (Fork of openexpense.org)
 
 **Encrypted local expense ledger. Deposits, what is left to spend, and a calendar wallet that never leaves your browser.**
 
